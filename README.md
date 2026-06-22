@@ -8,7 +8,7 @@ A macOS automation that orders your usual Birch Coffee drink with one click (or 
 2. Scrolls the location list and finds your store via OCR
 3. Navigates to your drink, selects size and milk
 4. Applies your wallet and submits the order
-5. Texts you "GO GET YO COFFEE ☕" when done
+5. Texts you "go get coffee" when done
 
 ## Requirements
 
